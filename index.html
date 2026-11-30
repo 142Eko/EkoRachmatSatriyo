@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Data Analyst & ML</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">Eko Rachmat Satriyo</div>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </header>
+
+    <main class="grid">
+      <!-- HERO -->
+      <div class="card about span-3">
+        <span class="badge">Open to Work • Data Analyst / ML</span>
+        <h1>Data Analyst who turns messy data into business decisions.</h1>
+        <p>Specialist in Python, SQL, Streamlit & Machine Learning. Focused on insights that business teams can execute immediately, not just pretty charts.</p>
+        <div class="actions">
+          <a href="#projects" class="btn primary">View Projects ↓</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 1 - AMAZON CHURN -->
+      <div class="card project-1 span-2" id="projects">
+        <span class="tag">MACHINE LEARNING • PYTHON</span>
+        <h2>Project #1<br />Customer Loss Prediction - Amazon Sales</h2>
+        <p>Predicting orders that will Cancel before shipping. 125,848 orders, Churn Rate 14.56%.</p>
+        <div class="stats">
+          <div><b>AUC 0.57</b><span>No Leakage</span></div>
+          <div><b>42.4%</b><span>Churn Recall</span></div>
+          <div><b>3 Features</b><span>Leakage Removed</span></div>
+        </div>
+        <p class="insight">Insight: Merchant + Standard + Size XS = highest risk segment for Cancel. Successfully detected leakage in Amount / Qty / Courier Status.</p>
+        <div class="actions">
+          <a href="https://ekorachmatsatrio-amazonorder-churnprediction.streamlit.app/" target="_blank" class="btn white">Live Demo →</a>
+          <a href="https://github.com/142Eko/amazonsaleschurn/tree/main" target="_blank" class="btn outline-white">GitHub →</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 - SALES DASHBOARD -->
+      <div class="card project-2 span-2">
+        <span class="tag">DATA ANALYST • DATA STUDIO</span>
+        <h2>Project #2<br />Sales Dashboard</h2>
+        <p>Revenue & product performance dashboard for owners who previously still did manual recaps in Excel.</p>
+        <div class="stats">
+          <div><b>+30%</b><span>Revenue</span></div>
+          <div><b>10 Hours</b><span>Manual Work Removed / Week</span></div>
+          <div><b>SQL</b><span>Data Pipeline</span></div>
+        </div>
+        <p class="insight">Insight: Owner can see which products sell best per day without waiting for weekly reports.</p>
+        <div class="actions">
+          <a href="https://datastudio.google.com/reporting/18a02b1f-e06b-4e92-8a2e-3c987b81a966" target="_blank" class="btn white">Live Demo →</a>
+          <a href="https://canva.link/5diclir1h3587p5" target="_blank" class="btn outline-white">Case Study →</a>
+        </div>
+      </div>
+
+      <!-- SKILLS -->
+      <div class="card skills span-2">
+        <h3>Core Skills</h3>
+        <div class="tags"><span>Python</span><span>SQL</span><span>Pandas</span><span>Scikit-learn</span> <span>TensorFlow</span><span>Streamlit</span><span>Looker Studio</span></div>
+      </div>
+
+      <!-- CERTIFICATIONS - BARU -->
+      <div class="card certs span-2">
+        <h3>Top Certifications</h3>
+        <div class="cert-list">
+          <a href="https://www.credential.net/b0b7de60-a237-4aa8-ad54-b54708fdd245" target="_blank"> TensorFlow Developer Certificate</a>
+          <a href="https://coursera.org/share/f1d37fbdb0b1aa56e1c30d203e2ddc20" target="_blank"> Machine Learning Specialization - DeepLearning.AI</a>
+          <a href="https://coursera.org/share/7d82b364e2e62eeea7eabb2667c6241c" target="_blank"> Mathematics for ML & Data Science</a>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
